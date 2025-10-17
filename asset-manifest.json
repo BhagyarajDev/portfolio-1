@@ -1,0 +1,20 @@
+{
+  "files": {
+    "main.css": "/BhagyarajDev/portfolio-1/static/css/main.675636e2.css",
+    "main.js": "/BhagyarajDev/portfolio-1/static/js/main.25614269.js",
+    "static/js/453.b05d8aa5.chunk.js": "/BhagyarajDev/portfolio-1/static/js/453.b05d8aa5.chunk.js",
+    "static/media/Screenshot 2025-10-17 230159.png": "/BhagyarajDev/portfolio-1/static/media/Screenshot 2025-10-17 230159.54ac4329517df20e4a4c.png",
+    "static/media/bg-light.png": "/BhagyarajDev/portfolio-1/static/media/bg-light.bac0efb485244a522981.png",
+    "static/media/bg-dark.png": "/BhagyarajDev/portfolio-1/static/media/bg-dark.f420c6b8458af72de935.png",
+    "static/media/Screenshot 2025-10-17 230958.png": "/BhagyarajDev/portfolio-1/static/media/Screenshot 2025-10-17 230958.5fc056c21fea889cab3e.png",
+    "static/media/Screenshot 2024-11-01 221550.png": "/BhagyarajDev/portfolio-1/static/media/Screenshot 2024-11-01 221550.57b04197ac594e69ce5d.png",
+    "index.html": "/BhagyarajDev/portfolio-1/index.html",
+    "main.675636e2.css.map": "/BhagyarajDev/portfolio-1/static/css/main.675636e2.css.map",
+    "main.25614269.js.map": "/BhagyarajDev/portfolio-1/static/js/main.25614269.js.map",
+    "453.b05d8aa5.chunk.js.map": "/BhagyarajDev/portfolio-1/static/js/453.b05d8aa5.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.675636e2.css",
+    "static/js/main.25614269.js"
+  ]
+}
